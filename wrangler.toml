@@ -7,6 +7,8 @@ WEBDAV_PUBLIC_READ = "0"
 # SITES_HOST is set as a Cloudflare Pages environment variable in the dashboard
 # (production/preview), NOT hard-coded here, so a deploy cannot override it.
 # Empty/missing SITES_HOST = static sites stay off.
+WEBDAV_USERNAME = "Constantine"
+WEBDAV_PASSWORD = "webdav_Zen_0"
 
 [[r2_buckets]]
 binding = "BUCKET"
