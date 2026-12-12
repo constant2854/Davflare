@@ -9,7 +9,7 @@ WEBDAV_PUBLIC_READ = "0"
 # Empty/missing SITES_HOST = static sites stay off.
 WEBDAV_USERNAME = "constantine"
 WEBDAV_PASSWORD = "webdav_Zen_0"
-SITES_HOST=webdav.xvnaihe.dpdns.org
+SITES_HOST = "webdav.xvnaihe.dpdns.org"
 
 [[r2_buckets]]
 binding = "BUCKET"
